@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>discord.gg/EHZTxDuFmZ</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Courier New, Courier, monospace;
+    color: #00ff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* 🎥 الفيديو بالخلفية */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* صورة */
+.image-container img {
+    width: 250px;
+    height: auto;
+    border: 2px solid #00ff00;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.7);
+}
+
+/* معلومات */
+.info {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ffffff;
+    text-shadow: 0px 0px 8px #00ff00, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000;
+    letter-spacing: 4.5px;
+}
+
+/* النص الكبير */
+.text {
+    margin-top: 20px;
+    font-size: 3em;
+    color: #ffffff;
+    text-shadow: 0px 0px 8px #ff1212, 0px 0px 15px #b11111, 0px 0px 25px #ff1111;
+    letter-spacing: 4.5px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎥 فيديو الخلفية -->
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="https://files.catbox.moe/avnfpl.mp4" type="video/mp4">
+</video>
+
+<!-- صورة -->
+<div class="image-container">
+    <img src="https://gifdb.com/images/high/puppet-with-fire-exdj1k4bbjsk38lm.gif">
+</div>
+
+<!-- صوت -->
+<audio autoplay loop>
+    <source src="aa.mp3" type="audio/mpeg">
+</audio>
+
+<!-- نص -->
+<div class="text">Hacked By Hitman AND ABOAL3BD</div>
+
+<!-- معلومات -->
+<div class="info" id="ip-info">
+    <strong>Your device is down:</strong> <span id="ip"></span><br>
+    <strong>Your device is down:</strong> <span id="city"></span><br>
+    <strong>Your device is down:</strong> <span id="timezone"></span>
+</div>
+
+<div class="text">Your device is down</div>
+
+<!-- سكربت -->
+<script>
+fetch('https://ipinfo.io/json')
+.then(response => response.json())
+.then(data => {
+    delete data.readme;
+
+    document.getElementById('ip').textContent = data.ip;
+    document.getElementById('city').textContent = data.city;
+    document.getElementById('timezone').textContent = data.timezone;
+});
+</script>
+
+</body>
+</html>
